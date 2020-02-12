@@ -10,8 +10,6 @@ IBM Cloud es la plataforma PaaS (Platform as a Service) de IBM. Con IBM Cloud es
 ## Nuestro proyecto
 En este proyecto crearemos una sencilla aplicación web que nos permitirá convertir números decimales en números romanos y vice-versa. Usaremos microservicios para realizar la conversión de los datos. Crearemos dos versiones de los microservicios, una en JavaScript y otra en Swift 4.2 para ver cómo se pueden usar distintos lenguajes de programación para obtener el mismo resultado y analizar las diferencias entre las dos versiones.
 
-### Un poco de historia
-
 ### Creación de una cuenta en IBM Cloud
 Para empezar a desarrollar su primer proyecto sobre IBM Cloud conéctese a http:// cloud.ibm.com/login
 
