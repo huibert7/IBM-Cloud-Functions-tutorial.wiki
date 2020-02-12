@@ -1,4 +1,4 @@
-# Desarrollo de una aplicación web usando MicroServicios implementados como FaaS (Serverless) en IBM Cloud
+# Desarrollo de una aplicación web usando microservicios implementados como FaaS (Serverless) en IBM Cloud
 ## Introducción
 ### ¿Qué son los MicroServicios?
 
@@ -8,6 +8,7 @@
 IBM Cloud es la plataforma PaaS (Platform as a Service) de IBM. Con IBM Cloud es posible crear todo tipo de aplicaciones (web, móviles o de big data) sin necesidad de tener que invertir de antemano en infraestructura, ya sea de hardware o de software. Con los múltiples servicios que esta plataforma ofrece a los desarrolladores (bases de datos, colas de mensajes, notificaciones, etc.), se pueden crear todo tipo de aplicaciones, desde las más sencillas hasta las más complejas.
 
 ## Nuestro proyecto
+En este proyecto crearemos una sencilla aplicación web que nos permitirá convertir números decimales en números romanos y vice-versa. Usaremos microservicios para realizar la conversión de los datos. Crearemos dos versiones de los microservicios, una en JavaScript y otra en Swift 4.2 para ver cómo se pueden usar distintos lenguajes de programación para obtener el mismo resultado y analizar las diferencias entre las dos versiones.
 
 ### Un poco de historia
 
