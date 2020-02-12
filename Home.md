@@ -1,6 +1,13 @@
 # Desarrollo de una aplicación web usando microservicios implementados como FaaS (Serverless) en IBM Cloud
 ## Introducción
 ### ¿Qué son los MicroServicios?
+Las primeras aplicaciones eran monolíticas. Toda la funcionalidad de la aplicación estaba contenida en un único programa. Esto generaba muchos problemas, las aplicaciones eran complejas de mantener, probar y documentar. Este problema quedó patente en los años 90 y se buscó romper esos monolitos y pasar a un modelo de componentes, los cuales podían ejecutarse en distintas máquinas, usando la red para comunicarse. La primera tecnología exitosa fue CORBA, presentada en 1991. Sin embargo, la adopción de CORBA fue limitada porque aunque era un estándar abierto, requería del uso de un broker propietario para conectar los distintos componentes.
+
+En el 2001 surgen los servicios SOAP, basados en el intercambio de archivos XML. Se trata de una tecnología desarrollada por IBM, Microsoft y SAP, cuyo principal objetivo era poder hacer comunicar componentes que residían en distintas plataformas de cómputo con distintas arquitecturas de hardware (mainframe, iSeries, RISC e Intel) y sistemas operativos (z/OS, OS/400, UNIX, Linux y Windows).
+
+El uso de los servicios SOAP fue muy popular hasta bien entrada la década de los 2010, sin embargo, mucha gente criticaba la complejidad de los mismos y el tamaño de los mensajes que se tenían que intercambiar. El resultado es que el uso de XML y de los servicios SOAP empezó a decaer y fue reemplazado por los servicios REST usando mensajes en formato JSON.
+
+Los servicios REST se usaron inicialmente para exponer APIs que fueran fácilmente consumibles desde cualquier aplicación multicanal. Sin embargo, rápidamente se descubrió que los microservicios podían ayudar a una aplicación a escalar de forma casi lineal, usando una plataforma de orquestación de contenedores como es Kubernetes u OpenShift de Red Hat. Actualmente, las aplicaciones Cloud-native, diseñadas específicamente para poder escalar en plataformas de nube, se diseñan utilizando una arquitectura de microservicios, en la que los servicios REST ya no se usan solo para exponer APIs, sino para implementar toda la lógica de negocios de la aplicación.
 
 ### ¿Qué es FaaS o Serverless?
 
