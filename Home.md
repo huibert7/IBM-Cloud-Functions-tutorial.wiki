@@ -46,3 +46,14 @@ Primero rellene los datos de su correo electrónico y valídelo. Posteriormente 
 [[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/4. Create Account.png|alt=Create Account]]
 
 A continuación, IBM le mandará un correo electrónico a la dirección que proporcionó. Lea el correo y siga las instrucciones para terminar el proceso de registro. Ya está listo para empezar a usar la plataforma PaaS de IBM.
+
+### Nuestro primer microservicios en Swift
+
+Una vez que se haya autentificado en la página dee IBM Cloud, lo primero que verá es el Dashboard. En esta página se muestra toda la información importante acerca de su espacio de trabajo en la nube. Como apenas estamos empezados, de momento no va a ver mucha información, pero si ya tuviera varias aplicaciones corriendo sobre la nube, en esta página tendría información al respecto.
+
+[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/5. Dashboard.png|alt=Create Account]]
+
+Nuestro primer paso va a ser crear una IBM Cloud Function. Para ello, vamos a pulsar el botón "Create resource"
+
+[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/6. Create resource.png|alt=Create Account]]
+
