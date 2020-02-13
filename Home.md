@@ -83,5 +83,5 @@ Indique el tipo de función que quiere crear.
 
 En este ejercicio vamos a crear acciones. Pulse la opción "Actions"
 
-[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/12. Create Action.png|alt=Create Action]]
+[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/13. Create Action.png|alt=Create Action]]
 
