@@ -65,3 +65,11 @@ Seleccione "Compute" en la barra de la izquierda y navegue en la página hasta e
 
 [[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/8. Compute.png|alt=Compute]]
 
+Haga clic sobre el recurso "Functions".
+
+[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/9. Functions.png|alt=Functions]]
+
+Esto nos lleva a la página principal de IBM Cloud Functions, que es donde nosotros podemos crear y administrar nuestras funciones.
+
+[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/10. IBM Cloud Functions.png|alt=Functions]]
+
