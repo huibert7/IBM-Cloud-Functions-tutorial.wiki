@@ -71,5 +71,17 @@ Haga clic sobre el recurso "Functions".
 
 Esto nos lleva a la página principal de IBM Cloud Functions, que es donde nosotros podemos crear y administrar nuestras funciones.
 
-[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/10. IBM Cloud Functions.png|alt=Functions]]
+[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/10. IBM Cloud Functions.png|alt=IBM Cloud Functions]]
+
+Ya estamos listos para poder crear nuestra primera función. Simplemente pulse el botón "Start Creating"
+
+[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/11. Start Creating.png|alt=Start Creating]]
+
+Indique el tipo de función que quiere crear.
+
+[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/12. Create.png|alt=Create]]
+
+En este ejercicio vamos a crear acciones. Pulse la opción "Actions"
+
+[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/12. Create Action.png|alt=Create Action]]
 
