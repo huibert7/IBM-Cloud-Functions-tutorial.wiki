@@ -51,9 +51,17 @@ A continuación, IBM le mandará un correo electrónico a la dirección que prop
 
 Una vez que se haya autentificado en la página dee IBM Cloud, lo primero que verá es el Dashboard. En esta página se muestra toda la información importante acerca de su espacio de trabajo en la nube. Como apenas estamos empezados, de momento no va a ver mucha información, pero si ya tuviera varias aplicaciones corriendo sobre la nube, en esta página tendría información al respecto.
 
-[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/5. Dashboard.png|alt=Create Account]]
+[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/5. Dashboard.png|alt=Dashboard]]
 
 Nuestro primer paso va a ser crear una IBM Cloud Function. Para ello, vamos a pulsar el botón "Create resource"
 
-[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/6. Create resource.png|alt=Create Account]]
+[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/6. Create resource.png|alt=Create resource]]
+
+Esto nos va a llevar al catálogo de recursos que se pueden crear en IBM Cloud. Existe una gran variedad de recursos en este catálogo, que van desde servidores bare-betal a instancias de base de datos administradas por IBM. Si no conoce el ofrecimiento de IBM en la nube, este puede ser un buen momento para ver todos los ofrecimientos existentes.
+
+[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/7. Services Catalog.png|alt=Services Catalog]]
+
+Seleccione "Compute" en la barra de la izquierda y navegue en la página hasta encontrar el ofrecimiento "Functions"
+
+[[https://github.com/huibert7/IBM-Cloud-Functions-tutorial/blob/master/Documentation/Images/8. Compute.png|alt=Compute]]
 
